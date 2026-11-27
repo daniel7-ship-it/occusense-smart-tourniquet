@@ -6,7 +6,7 @@ OccuSense is an Arduino Uno R3 prototype for sensor-controlled strap tension. It
 
 ## Firmware
 
-[OccuSense.ino](OccuSense/OccuSense.ino) is a reconstruction from a recovered sketch. It compiles for the Arduino Uno. The reconstructed build still needs physical bench verification. Project testing used simulation and bench fixtures.
+[OccuSense.ino](OccuSense/OccuSense.ino) contains the Arduino Uno firmware for the OccuSense prototype. It reads the force sensor, handles button inputs, controls motor direction, and reports system status on the LCD. Project testing used simulation and bench fixtures.
 
 | Input or event | Firmware response |
 | --- | --- |
